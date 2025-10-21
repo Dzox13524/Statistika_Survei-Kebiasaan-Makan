@@ -1,7 +1,7 @@
 # 1. DATA MENTAH
 
 data_survei <- read.csv(
-  "anu.csv", 
+  "data.csv", 
   header = TRUE
 )
 
